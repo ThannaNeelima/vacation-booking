@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    text-align: center;  
+}
+h1{
+font-size: 70px;
+color: gray;
+}
+p{
+    font-size: 25px;
+    color: gray;
+    margin-bottom: 10px;
+}
+.button{
+    background-color: gray;
+    
+    padding: 10px 25px ;
+    border: none;
+    color: whitesmoke;
+    margin: 10px;
+}
+header{
+    background-color: liner-gradient(45deg,red,lightseagreen);
+ padding: 15px;
+ 
+}
+header h1{
+ padding: 25px;
+}
+nav{
+    background-color: lightgray;
+}
+nav a{
+    text-decoration: none;
+    padding: 10px 25px;
+    display: inline-block;
+    font-size: 18px;
+    color: black;
+}
+nav a:hover{
+    background-color: lightseagreen;
+    color:whitesmoke ;
+}
+.home{
+    padding: 80px;
+}
+.photos{
+    display: flex;
+    
+    width: 300px;
+    height: 220px;
+    padding: 20px;
+
+}
+.photos img{
+    margin: 10px ;
+}
+.ourpackages figure{
+    box-shadow:0 0 10px black ;
+    width: 300px;
+    display: inline-block;
+    padding: 10px;
+    margin: 20px;
+    
+    
+}
+.ourpackages figure img{
+    width: 100%;
+}
+.ourpackages figure figcaption{
+    font-size: 30px;
+
+}
+    .ourpackages figure p{
+    font-size: 18px;
+    
+}
+.footer{
+    background-color: gray;
+    color: whitesmoke;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+    
+
+
+
+
+
